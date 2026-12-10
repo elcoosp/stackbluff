@@ -1,0 +1,21 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": [
+    "stackbluffwebsocket"
+  ],
+  "apple": {
+    "moduleName": "StackBluffWebSocket"
+  },
+  "android": {
+    "namespace": [
+      "stackbluffwebsocket"
+    ],
+    "cxxLibName": "StackBluffWebSocket"
+  },
+  "ignorePaths": [
+    "**/node_modules",
+    "**/.build",
+    "**/.swiftpm"
+  ]
+}

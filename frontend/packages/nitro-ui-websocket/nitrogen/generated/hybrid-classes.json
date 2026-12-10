@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "classes": {
+    "WebSocketClient": {
+      "android": {
+        "implementation": {
+          "className": "HybridWebSocketClient"
+        },
+        "language": "kotlin"
+      },
+      "apple": {
+        "implementation": {
+          "className": "HybridWebSocketClient"
+        },
+        "language": "swift"
+      }
+    }
+  }
+}
