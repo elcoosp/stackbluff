@@ -255,8 +255,8 @@ importers:
         specifier: 0.5.0
         version: 0.5.0
       nitro-ui-filament:
-        specifier: file:../../../../document/repos/nitro-ui-filament
-        version: file:../../document/repos/nitro-ui-filament(nitro-core@1.0.0-alpha.nightly.137.gd4793c40b8b8)(nitro-ui-renderer@0.5.0(@types/react@19.3.3))(react@19.3.0)
+        specifier: file:./Modules/nitro-ui-filament
+        version: file:apps/mobile-nitro/Modules/nitro-ui-filament
       nitro-ui-glass:
         specifier: 0.5.0
         version: 0.5.0(@types/react@19.3.3)
@@ -6712,19 +6712,8 @@ packages:
   nitro-ui-dev@0.5.0:
     resolution: {integrity: sha512-8xF1p+hSXWm1X9AA/PlJr1U/1+ICh30Spc8tYxtE/nUROnco4k1Z/7yUQfqttNFJA1uk6ai4VBoREc/RH6r7SQ==}
 
-  nitro-ui-filament@file:../../document/repos/nitro-ui-filament:
-    resolution: {directory: ../../document/repos/nitro-ui-filament, type: directory}
-    peerDependencies:
-      nitro-core: '*'
-      nitro-ui-renderer: '>=0.5.0'
-      react: '>=19'
-    peerDependenciesMeta:
-      nitro-core:
-        optional: true
-      nitro-ui-renderer:
-        optional: true
-      react:
-        optional: true
+  nitro-ui-filament@file:apps/mobile-nitro/Modules/nitro-ui-filament:
+    resolution: {directory: apps/mobile-nitro/Modules/nitro-ui-filament, type: directory}
 
   nitro-ui-glass@0.5.0:
     resolution: {integrity: sha512-kihxIn9zDPjTh0HoWh10Jxx8vLV47mUk+5PGPwIOlo890PV+AIJkR8p57zDvs+e9JSCrFYyae/eDeP8V1sQuSw==}
@@ -15817,11 +15806,7 @@ snapshots:
     dependencies:
       nitro-core: 1.0.0-alpha.nightly.137.gd4793c40b8b8
 
-  nitro-ui-filament@file:../../document/repos/nitro-ui-filament(nitro-core@1.0.0-alpha.nightly.137.gd4793c40b8b8)(nitro-ui-renderer@0.5.0(@types/react@19.3.3))(react@19.3.0):
-    optionalDependencies:
-      nitro-core: 1.0.0-alpha.nightly.137.gd4793c40b8b8
-      nitro-ui-renderer: 0.5.0(@types/react@19.3.3)
-      react: 19.3.0
+  nitro-ui-filament@file:apps/mobile-nitro/Modules/nitro-ui-filament: {}
 
   nitro-ui-glass@0.5.0(@types/react@19.3.3):
     dependencies:
