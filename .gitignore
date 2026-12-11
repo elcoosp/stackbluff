@@ -18,3 +18,7 @@ dump.txt
 stackbluff.db
 stackbluff.db-shm
 stackbluff.db-wal
+
+# ship delivery artifacts (generated per task, not committed)
+.github/pr-body.md
+ship.toml
