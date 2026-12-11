@@ -56,13 +56,29 @@ export interface AuthResponse {
 
 export const authApi = {
   login: (email: string, password: string) =>
-    request<AuthResponse>('/auth/login', { method: 'POST', body: JSON.stringify({ email, password }) }),
+    request<AuthResponse>('/auth/login', {
+      method: 'POST',
+      body: JSON.stringify({ email, password }),
+    }),
   register: (username: string, email: string, password: string) =>
-    request<AuthResponse>('/auth/register', { method: 'POST', body: JSON.stringify({ username, email, password }) }),
+    request<AuthResponse>('/auth/register', {
+      method: 'POST',
+      body: JSON.stringify({ username, email, password }),
+    }),
   forgotPassword: (email: string) =>
-    request<{ message: string }>('/auth/forgot-password', { method: 'POST', body: JSON.stringify({ email }) }),
+    request<{ message: string }>('/auth/forgot-password', {
+      method: 'POST',
+      body: JSON.stringify({ email }),
+    }),
   resetPassword: (token: string, new_password: string) =>
-    request<{ message: string }>('/auth/reset-password', { method: 'POST', body: JSON.stringify({ token, new_password }) }),
+    request<{ message: string }>('/auth/reset-password', {
+      method: 'POST',
+      body: JSON.stringify({ token, new_password }),
+    }),
+  // GET /api/auth/verify-email?token=… — identical to the PWA's
+  // shared/src/auth/api.ts verifyEmail (query-param GET, no body).
+  verifyEmail: (token: string) =>
+    request<{ message: string }>(`/auth/verify-email?token=${encodeURIComponent(token)}`),
   me: () => request<AuthResponse['user'] & { balance: number }>('/auth/me'),
 };
 
@@ -111,7 +127,8 @@ export interface ClubSummary {
 export const clubApi = {
   list: () => request<ClubSummary[]>('/clubs'),
   detail: (id: string) => request<ClubSummary>(`/clubs/${id}`),
-  join: (code: string) => request<ClubSummary>('/clubs/join', { method: 'POST', body: JSON.stringify({ code }) }),
+  join: (code: string) =>
+    request<ClubSummary>('/clubs/join', { method: 'POST', body: JSON.stringify({ code }) }),
 };
 
 export interface Mission {
